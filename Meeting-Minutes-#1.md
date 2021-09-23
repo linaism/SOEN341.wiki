@@ -1,3 +1,7 @@
+
+[Discord Link](https://discord.com/channels/@me/888150904174432266/890696562202771456)
+
+
 Introduction of the Team members.
 1. Elyes Bahri 
 2. Anusha Reddy Lattupally
