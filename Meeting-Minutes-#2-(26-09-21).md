@@ -6,5 +6,6 @@ Dividing Sprint1 Tasks:
 5. Core Feature 3 + User Story-Kevin
 6. Teammates + Username-Lina
 7. Programming Languages and Techniques-Ahmed
+
 Additional Features Discussed:
  
