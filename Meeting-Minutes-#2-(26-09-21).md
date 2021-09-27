@@ -1,3 +1,8 @@
+
+1.Discussion regarding grading for sprint 1.
+2.Discussion about the pull requests, commits and user stories of the application.
+3.Sharing ideas about the planning for further sprints.
+
 Dividing Sprint1 Tasks:
 1. Description-Anusha
 2. Objectives-Elyes
