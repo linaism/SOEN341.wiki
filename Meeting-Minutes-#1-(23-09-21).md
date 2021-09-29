@@ -1,7 +1,3 @@
-
-[Discord Link](https://discord.com/channels/@me/888150904174432266/890696562202771456)
-
-
 Introduction of the Team members.
 1. Elyes Bahri 
 2. Anusha Reddy Lattupally
@@ -12,9 +8,15 @@ Introduction of the Team members.
 7. Lina Ismail
 
 Checking with existing Core features
-1. Asking and answering the questions.
+1. Asking and answering the questions
 2. Voting On the answers
-3. Accepting the best answer.
+3. Accepting the best answer 
+
+- Met in person and on discord chat for members who couldn't come in person 
+- Set up GitHub environment 
+- Created the project repo 
+- Started updating the readme with team member names and github usernames
+- Discussed scheduling another meeting to split up tasks
 
 
 
