@@ -12,6 +12,7 @@ Checking with existing Core features
 2. Voting On the answers
 3. Accepting the best answer 
 
+Meeting minutes: 
 - Met in person and on discord chat for members who couldn't come in person 
 - Set up GitHub environment 
 - Created the project repo 
