@@ -1,4 +1,4 @@
-Introduction of the Team members.
+## Introduction of the Team members
 1. Elyes Bahri 
 2. Anusha Reddy Lattupally
 3. Ahmed Enani
@@ -7,12 +7,12 @@ Introduction of the Team members.
 6. Anita Rao
 7. Lina Ismail
 
-Checking with existing Core features
+## Checking with existing Core features
 1. Asking and answering the questions
 2. Voting On the answers
 3. Accepting the best answer 
 
-Meeting minutes: 
+## Meeting minutes
 - Met in person and on discord chat for members who couldn't come in person 
 - Set up GitHub environment 
 - Created the project repo 
