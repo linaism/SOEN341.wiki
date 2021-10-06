@@ -1,3 +1,3 @@
 - Create more sub-user stories for asking questions and answering question and determine risk (high risk/high value) and priority for each
-- More Details for meeting minutes 
+- More details for meeting minutes 
 - Can book another appointment to go over sub-user stories once more are added
