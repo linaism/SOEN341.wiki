@@ -1,10 +1,12 @@
-Discussion included Programming Languages and Techniques:
+## Discussion regarding Programming Languages and Techniques
 
 Team decided that MySQL database would be better and easy to use compared to other databases.
 1) Replacing Mongodb with MySQL 
 2) Adding Bootstrap 
 
-Sharing thoughts regarding the features that were mailed by the TA, the features were:
+## Features discussion
+
+Sharing thoughts regarding the features that were emailed by the TA, the features were:
 
 1. Home page, where I could see/edit my profile, I could see the questions I asked, answers I voted or answered, the collection of the questions that I saved.
 2. Index page, where I could explore the current questions. It should list the questions, number of answers, if there is any answer accepted as the best answer. I also want to filter questions by some simple tags.
@@ -19,17 +21,17 @@ The result of the meeting ended with the following questions to ask TA and maint
 4) Listing the questions and number of answers as task for core feature 1
 5) Having the home page be the login page instead of user profile
 The rest of the features are good.
- 
-All the team members are agreed to have team meeting before and after the meet with TA which on Wednesday 1:15 PM
 
-1) From the this Week, Team meeting was fixed On Tuesday 9:30 PM and also Thursday Morning.
+## Meeting times fixed
+- Moved the TA meeting to Wednesdays 1:15 PM so that everyone can make it
+- Team members agreed to have team a meeting before and after the meeting with the TA
+- From the this Week, team meeting are fixed on Tuesdays 9:30 PM and Thursday mornings.
 
-**Plan for the Next meet:**
-
+## Plan for next meeting
 1) Finalize the sub user stories to work for the next sprint.
-2) Finalize the backend framework to work with.
-3) Add Risk and priority and story points and story description to the user stories.
-4) According to the story size and priority should start working on the user stories.
+2) Finalize the backend framework to work with and familiarize ourselves with it.
+3) Add risk, priority, story points and story description to the user stories.
+4) We should start working on the user stories according to the story size and priority. 
 5) Divide the tasks among the team individually to work on the stories.
 
 
