@@ -28,7 +28,7 @@ All the team members are agreed to have team meeting before and after the meet w
 
 1) Finalize the sub user stories to work for the next sprint.
 2) Finalize the backend framework to work with.
-3) Add Risk and priority and story points to the user stories.
+3) Add Risk and priority and story points and story description to the user stories.
 4) According to the story size and priority should start working on the user stories.
 5) Divide the tasks among the team individually to work on the stories.
 
