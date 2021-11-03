@@ -13,6 +13,8 @@ General reminders:
 ### Additional Features (for now)
 - Search bar to look up specific questions 
 - The ability to insert an image to a question 
+- Time of the questions and answers posted.
+- Total number of questions in the question page list
 
 ### Preparing for Meeting with TA 
 * Come up with additional features 
