@@ -1,5 +1,4 @@
-# Discussion about the updates that the tasks team were assigned.
+# Discussion about updates for the assigned tasks
 
-As every tasks is interlinked with other task , team has faced the issues to work on their respective story, this has been discussed and sorted by setting up the deadlines for the tasks for upcoming features.
-
-Every one has done their tasks related to their story, but need some edits together.
+* Since every tasks is interlinked with other tasks, some team members faced issues to work on their respective story.
+* This has been discussed and sorted by setting up the deadlines for the tasks for upcoming features.
