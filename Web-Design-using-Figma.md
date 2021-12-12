@@ -1,0 +1,1 @@
+The design for the web app's layout follows the following [Figma design](https://www.figma.com/file/Am5lVxIrXT3lpgCjtWO5xe/Stacked-Over?node-id=0%3A1).
