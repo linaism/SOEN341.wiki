@@ -1,4 +1,4 @@
-# Discussion about the setting up the environments
+## Discussion about the setting up the environments
 * The team has set the environments in their local environment
 
 ## Discussion about the respective features that everyone were assigned.
